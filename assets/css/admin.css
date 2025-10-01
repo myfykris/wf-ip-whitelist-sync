@@ -1,0 +1,264 @@
+/**
+ * Admin Styles for WordFence IP Whitelist Sync
+ *
+ * @package WF_IP_Whitelist_Sync
+ */
+
+/* Dashboard */
+.wfipws-dashboard .wfipws-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+	gap: 20px;
+	margin: 20px 0;
+}
+
+.wfipws-card {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+	padding: 20px;
+}
+
+.wfipws-card h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.wfipws-card table {
+	margin-top: 15px;
+}
+
+.wfipws-card table td {
+	padding: 8px 10px;
+}
+
+.wfipws-card table td:first-child {
+	font-weight: 600;
+	width: 60%;
+}
+
+.wfipws-actions {
+	margin: 30px 0;
+}
+
+.wfipws-actions .button-hero {
+	margin-right: 10px;
+	margin-bottom: 10px;
+}
+
+.wfipws-wordfence-status {
+	margin-top: 20px;
+}
+
+/* Status Colors */
+.wfipws-success {
+	color: #46b450;
+}
+
+.wfipws-error {
+	color: #dc3232;
+}
+
+.wfipws-warning {
+	color: #f56e28;
+}
+
+/* Status Badges */
+.wfipws-status-manual,
+.wfipws-status-auto,
+.wfipws-status-disabled {
+	padding: 3px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.wfipws-status-manual {
+	background: #72aee6;
+	color: #fff;
+}
+
+.wfipws-status-auto {
+	background: #46b450;
+	color: #fff;
+}
+
+.wfipws-status-disabled {
+	background: #dcdcde;
+	color: #50575e;
+}
+
+/* Sync Sources Page */
+.wfipws-sync-sources table a {
+	text-decoration: none;
+}
+
+.wfipws-sync-sources table td {
+	vertical-align: middle;
+}
+
+/* Manual Sync Pages */
+.wfipws-manual-sync-step1 .sync-source-item {
+	padding: 15px;
+	margin: 10px 0;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+}
+
+.wfipws-manual-sync-step1 .sync-source-item:hover {
+	background: #fff;
+}
+
+.wfipws-manual-sync-step1 .sync-source-checkbox {
+	margin-right: 10px;
+	vertical-align: middle;
+}
+
+.wfipws-manual-sync-step1 .sync-source-details {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.wfipws-manual-sync-step1 .source-label {
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.wfipws-manual-sync-step1 .source-meta {
+	color: #666;
+	font-size: 12px;
+	margin-top: 3px;
+}
+
+.wfipws-manual-sync-step2 .source-preview {
+	margin: 20px 0;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 3px;
+}
+
+.wfipws-manual-sync-step2 .source-preview.fetch-error {
+	border-left: 4px solid #dc3232;
+}
+
+.wfipws-manual-sync-step2 .source-preview.fetch-success {
+	border-left: 4px solid #46b450;
+}
+
+.wfipws-manual-sync-step2 .source-preview h3 {
+	margin-top: 0;
+}
+
+.wfipws-manual-sync-step2 .ip-diff-section {
+	margin: 15px 0;
+}
+
+.wfipws-manual-sync-step2 .ip-diff-section label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 5px;
+}
+
+.wfipws-manual-sync-step2 .ip-diff-section textarea {
+	width: 100%;
+	font-family: monospace;
+	font-size: 12px;
+}
+
+.wfipws-manual-sync-step2 .ip-add {
+	border-left: 3px solid #46b450;
+}
+
+.wfipws-manual-sync-step2 .ip-remove {
+	border-left: 3px solid #dc3232;
+}
+
+.wfipws-manual-sync-step3 .source-result {
+	margin: 20px 0;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 3px;
+}
+
+.wfipws-manual-sync-step3 .source-result.result-success {
+	border-left: 4px solid #46b450;
+}
+
+.wfipws-manual-sync-step3 .source-result.result-error {
+	border-left: 4px solid #dc3232;
+}
+
+.wfipws-manual-sync-step3 .result-stats {
+	margin: 10px 0;
+	padding: 10px;
+	background: #f9f9f9;
+	border-radius: 3px;
+}
+
+.wfipws-manual-sync-step3 .result-stats table {
+	width: 100%;
+}
+
+.wfipws-manual-sync-step3 .result-stats td {
+	padding: 5px 10px;
+}
+
+.wfipws-manual-sync-step3 .summary {
+	margin: 30px 0;
+	padding: 20px;
+	background: #e7f5fe;
+	border: 1px solid #72aee6;
+	border-radius: 3px;
+}
+
+.wfipws-manual-sync-step3 .summary h3 {
+	margin-top: 0;
+}
+
+/* Forms */
+.wfipws-settings textarea.large-text,
+.wfipws-edit-source textarea.large-text {
+	max-width: 100%;
+}
+
+.wfipws-edit-source .source-stats {
+	margin: 20px 0;
+	padding: 15px;
+	background: #f9f9f9;
+	border-radius: 3px;
+}
+
+.wfipws-edit-source .source-stats table {
+	width: 100%;
+}
+
+.wfipws-edit-source .source-stats td {
+	padding: 5px 10px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+	.wfipws-dashboard .wfipws-cards {
+		grid-template-columns: 1fr;
+	}
+
+	.wfipws-actions .button-hero {
+		display: block;
+		width: 100%;
+		margin-bottom: 10px;
+	}
+}
+
+/* Dashicons in text */
+.wfipws-success .dashicons,
+.wfipws-error .dashicons,
+.wfipws-warning .dashicons {
+	font-size: inherit;
+	width: auto;
+	height: auto;
+}
